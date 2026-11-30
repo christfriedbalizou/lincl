@@ -1,5 +1,17 @@
 # Changelog
 
+## [4.2.0](https://github.com/christfriedbalizou/lincl/compare/v4.1.2...v4.2.0) (2026-11-30)
+
+
+### Features
+
+* **deps:** update dependency pip-tools ( 7.6.2 ➔ 7.7.0 ) ([#93](https://github.com/christfriedbalizou/lincl/issues/93)) ([07fe1df](https://github.com/christfriedbalizou/lincl/commit/07fe1df9667502aa5f91d35f5d0b85d8453b7666))
+
+
+### Bug Fixes
+
+* **deps:** update dependency exceptiongroup ( 1.3.1 ➔ 1.3.2 ) ([#94](https://github.com/christfriedbalizou/lincl/issues/94)) ([b2a9f61](https://github.com/christfriedbalizou/lincl/commit/b2a9f6108c6299b7c5583eebcd086c824e064054))
+
 ## [4.1.2](https://github.com/christfriedbalizou/lincl/compare/v4.1.1...v4.1.2) (2026-11-28)
 
 
