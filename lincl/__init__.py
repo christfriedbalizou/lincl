@@ -15,7 +15,7 @@ from lincl.exceptions import (
 from lincl.models import CommandResult, ExecutionOptions
 
 __title__ = "lincl"
-__version__ = "4.2.0"
+__version__ = "4.2.1"
 __author__ = "Christfried BALIZOU"
 
 __all__ = [

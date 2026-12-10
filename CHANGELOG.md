@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.2.1](https://github.com/christfriedbalizou/lincl/compare/v4.2.0...v4.2.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency pip ( 26.3 ➔ 26.3.1 ) ([#103](https://github.com/christfriedbalizou/lincl/issues/103)) ([8dbfa1d](https://github.com/christfriedbalizou/lincl/commit/8dbfa1da95ee3e9145f2937475c1dd1db018df19))
+
 ## [4.2.0](https://github.com/christfriedbalizou/lincl/compare/v4.1.2...v4.2.0) (2026-11-30)
 
 
