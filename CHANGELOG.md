@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.3.0](https://github.com/christfriedbalizou/lincl/compare/v4.2.1...v4.3.0) (2026-12-11)
+
+
+### Features
+
+* **deps:** update dependency pytest ( 9.1.1 ➔ 9.2.0 ) ([#89](https://github.com/christfriedbalizou/lincl/issues/89)) ([ee4c3db](https://github.com/christfriedbalizou/lincl/commit/ee4c3db9bf381501e857f32b4e29289efa500148))
+
 ## [4.2.1](https://github.com/christfriedbalizou/lincl/compare/v4.2.0...v4.2.1) (2026-12-10)
 
 
